@@ -1,0 +1,38 @@
+@import './styles/common.css';
+
+:root {
+  --navy: #1E3A5F;
+  --gold: #E8A33D;
+  --green: #2E7D32;
+  --red: #C0392B;
+  --bg: #F7F5F0;
+  --card-bg: #FFFFFF;
+  --text: #2C2C2C;
+  --text-light: #6B6B6B;
+  --border: #E0DDD5;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background-color: var(--bg);
+  color: var(--text);
+}
+
+h1, h2, h3 {
+  color: var(--navy);
+}
+
+button {
+  cursor: pointer;
+  font-family: inherit;
+}
+
+input, select {
+  font-family: inherit;
+}
+
